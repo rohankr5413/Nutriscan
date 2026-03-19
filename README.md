@@ -83,15 +83,16 @@ NutriScan/
 ## 📸 Screenshots
 
 ### 🏠 Home Screen
-![Home](screenshots/Home.jpeg)
+<img src="screenshots/Home.jpeg" width="300">
 
-### 📷 Upload / Capture Screen
-![Upload](screenshots/Upload.jpeg)
-![capture](screenshots/Capture.jpeg)
+### 📤 Upload Screen
+<img src="screenshots/Upload.jpeg" width="300">
 
-### 🤖 Prediction Result and Nutrition Details
-![Result](screenshots/Result.jpeg)
+### 📷 Capture Screen
+<img src="screenshots/Capture.jpeg" width="300">
 
+### 🤖 Result Screen
+<img src="screenshots/Result.jpeg" width="300">
 
 ---
 
