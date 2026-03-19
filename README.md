@@ -89,11 +89,9 @@ NutriScan/
 ![Upload](screenshots/Upload.jpeg)
 ![capture](screenshots/Upload.jpeg)
 
-### 🤖 Prediction Result
-![Result](screenshots/Result.png)
+### 🤖 Prediction Result and Nutrition Details
+![Result](screenshots/Result.jpeg)
 
-### 📊 Nutrition Details
-![Nutrition](screenshots/Result.png)
 
 ---
 
