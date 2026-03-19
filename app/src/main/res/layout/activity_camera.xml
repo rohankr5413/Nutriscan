@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Camera Preview -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Top Overlay (optional title) -->
+    <TextView
+        android:id="@+id/cameraTitle"
+        android:text="Scan Fruit / Vegetable"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#66000000"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center" />
+
+    <!-- Capture button at bottom center -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:paddingBottom="40dp">
+
+        <View
+            android:id="@+id/captureButton"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:background="@drawable/capture_button_bg" />
+    </LinearLayout>
+
+    <!-- ⭐ Loading Spinner -->
+    <ProgressBar
+        android:id="@+id/loadingBar"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <!-- ⭐ Gallery Import Button -->
+    <ImageView
+        android:id="@+id/galleryButton"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom|left"
+        android:layout_marginLeft="25dp"
+        android:layout_marginBottom="50dp"
+        android:padding="10dp"
+        android:src="@drawable/ic_gallery"
+        android:background="@drawable/gallery_button_bg" />
+
+</FrameLayout>
