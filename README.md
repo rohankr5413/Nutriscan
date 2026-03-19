@@ -1,29 +1,29 @@
-# 🥗 NutriScan – Smart Food Classification & Nutrition Analyzer
+#  NutriScan – Smart Food Classification & Nutrition Analyzer
 
 NutriScan is an AI-powered Android application that classifies food items (organic vs inorganic) using image processing and provides nutritional insights to support healthy lifestyle choices.
 
 ---
 
-## 🚀 Features
+##  Features
 
-* 📸 **Food Image Classification**
+*  **Food Image Classification**
   Detects and classifies food items using deep learning models.
 
-* 🥦 **Organic vs Inorganic Detection**
+*  **Organic vs Inorganic Detection**
   Differentiates between organic and non-organic food products.
 
-* 📊 **Nutritional Information**
+*  **Nutritional Information**
   Displays calorie count and essential nutrition details.
 
-* 🤖 **AI-Powered System**
+*  **AI-Powered System**
   Uses Convolutional Neural Networks (CNN) for accurate predictions.
 
-* 📱 **User-Friendly Android App**
+*  **User-Friendly Android App**
   Clean UI built using modern Android development practices.
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 * **Frontend:** Android (Kotlin / XML)
 * **Backend / Model:** Python (Deep Learning)
@@ -32,7 +32,7 @@ NutriScan is an AI-powered Android application that classifies food items (organ
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 NutriScan/
@@ -45,7 +45,7 @@ NutriScan/
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 🔹 Prerequisites
 
@@ -71,7 +71,7 @@ NutriScan/
 
 ---
 
-## 🧪 How It Works
+##  How It Works
 
 1. User uploads or captures a food image
 2. Image is preprocessed (resizing, normalization)
@@ -80,46 +80,46 @@ NutriScan/
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
-### 🏠 Home Screen
+###  Home Screen
 <img src="screenshots/Home.jpeg" width="300">
 
-### 📤 Upload Screen
+###  Upload Screen
 <img src="screenshots/Upload.jpeg" width="300">
 
-### 📷 Capture Screen
+###  Capture Screen
 <img src="screenshots/Capture.jpeg" width="300">
 
-### 🤖 Result Screen
+###  Result Screen
 <img src="screenshots/Result.jpeg" width="300">
 
 ---
 
-## 📌 Future Improvements
+##  Future Improvements
 
-* 🔍 Real-time food detection using camera
-* 🍎 Expanded food dataset
-* 📊 Personalized diet recommendations
-* ☁️ Cloud-based model deployment
-* 📈 Calorie tracking dashboard
+*  Real-time food detection using camera
+*  Expanded food dataset
+*  Personalized diet recommendations
+*  Cloud-based model deployment
+*  Calorie tracking dashboard
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome!
 Feel free to fork the repository and submit a pull request.
 
 ---
 
-## 📜 License
+##  License
 
 This project is licensed under the MIT License.
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Rohan Kumar**
 B.Tech CSIT (Final Year)
